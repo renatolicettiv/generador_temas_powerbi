@@ -1,0 +1,44 @@
+{
+  "name": "estandar_theme",
+  "dataColors": [
+    "#001a41",
+    "#2a4060",
+    "#556680",
+    "#7f8ca0",
+    "#aab2bf",
+    "#d4d8df"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#001a41",
+  "tableAccent": "#11427c",
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "titleText": {
+      "*": {
+        "*": [
+          {
+            "color": {
+              "solid": {
+                "color": "#001a41"
+              }
+            },
+            "fontSize": 16
+          }
+        ]
+      }
+    }
+  }
+}
